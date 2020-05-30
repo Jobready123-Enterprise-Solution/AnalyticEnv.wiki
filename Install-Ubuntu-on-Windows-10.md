@@ -16,7 +16,3 @@ The commands need practice. If it dosen't make sense to you in the first place, 
 Step 5 - now you are in linux. Download anaconda linux distribution
 https://www.anaconda.com/products/individual
 
-Step 6 - use following commands to install it
-
-Step 7 - you can also write a bash file to install it 
-
